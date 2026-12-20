@@ -1,0 +1,136 @@
+{
+  "name": "Atellie ZtudioZ — Definitive Edition",
+  "short_name": "Atellie ZtudioZ",
+  "description": "Seu estúdio digital para organizar referências, paletas, projetos, moodboards e estudos de arte",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121316",
+  "theme_color": "#202124",
+  "orientation": "any",
+  "scope": "./",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "art",
+    "design",
+    "productivity",
+    "education"
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Referências",
+      "short_name": "Referência",
+      "description": "Abrir referências visuais",
+      "url": "./#refs",
+      "icons": [
+        {
+          "src": "icons/icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Paletas",
+      "short_name": "Paleta",
+      "description": "Abrir paletas de cores",
+      "url": "./#pals",
+      "icons": [
+        {
+          "src": "icons/icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Laboratório de Cores",
+      "short_name": "Lab Cores",
+      "description": "Abrir laboratório de harmonias e gradientes",
+      "url": "./#colors",
+      "icons": [
+        {
+          "src": "icons/icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Instalação e ajuda",
+      "short_name": "Ajuda",
+      "description": "Abrir guia de instalação e diagnóstico",
+      "url": "./#welcome",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false
+}

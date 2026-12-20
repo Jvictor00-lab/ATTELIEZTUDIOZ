@@ -1,0 +1,41 @@
+/* 7.0.1 — independent personal profile, uses existing theme tokens. */
+.zt-profile { max-width:1200px; margin-inline:auto; display:grid; gap:20px; }
+.zt-profile-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--studio-radius,16px); min-width:0; overflow:hidden; }
+.zt-profile-cover { height:clamp(125px,18vw,230px); background:radial-gradient(ellipse at 75% 10%,var(--accent),transparent 64%),linear-gradient(135deg,var(--bg-elevated),var(--accent-subtle)); overflow:hidden; }
+.zt-profile-cover img { width:100%;height:100%;object-fit:cover;display:block; }
+.zt-profile-identity { display:flex; align-items:end; gap:18px; padding:0 26px; margin-top:-46px; position:relative; }
+.zt-profile-avatar { flex:0 0 106px; width:106px; height:106px; border-radius:50%; border:5px solid var(--surface); background:var(--accent-subtle); color:var(--appearance-accent-text,var(--accent)); display:grid; place-items:center; overflow:hidden; font-weight:700;font-size:36px; }
+.zt-profile-avatar img,.zt-profile-avatar-small img { width:100%;height:100%;object-fit:cover; }
+.zt-profile-name { flex:1;min-width:0;padding-bottom:4px;overflow-wrap:anywhere; }
+.zt-profile-name h2 { font-size:clamp(22px,3vw,32px);line-height:1.2;margin:4px 0; }
+.zt-profile-name p { color:var(--text-muted); }
+.zt-profile-kicker { color:var(--appearance-accent-text,var(--accent));font-size:10px;font-weight:700;letter-spacing:.12em; }
+.zt-profile-local { font-size:11px;color:var(--text-muted);border:1px solid var(--border);padding:5px 10px;border-radius:99px;white-space:nowrap;margin-bottom:6px; }
+.zt-profile-summary { padding:14px 26px 22px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.zt-profile-summary p:last-child { color:var(--text-muted);font-size:12px;margin-top:6px; }
+.zt-profile-grid { display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start; }
+.zt-profile-panel { padding:22px; }
+.zt-profile-panel h3 { margin:0 0 6px;font-size:17px; }
+.zt-profile-panel>p { font-size:13px; }
+.zt-profile-side { display:grid;gap:18px; }
+.zt-profile-photo-actions { display:flex;flex-wrap:wrap;gap:7px;margin-top:20px; }
+.zt-profile-upload { position:relative;cursor:pointer;overflow:hidden; }
+.zt-profile-upload input { position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer; }
+.zt-profile-upload:focus-within { outline:2px solid var(--accent);outline-offset:2px; }
+.zt-profile-hint { font-size:11px!important;line-height:1.55;margin:10px 0; }
+.zt-profile-fields { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:18px; }
+.zt-profile-fields label { display:grid;gap:7px;font-size:13px;font-weight:600; }
+.zt-profile-wide { grid-column:1/-1; }
+.zt-profile-fields input,.zt-profile-fields textarea { width:100%;min-width:0; }
+.zt-profile-footer { margin-top:20px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap; }
+#profileStatus { color:var(--text-muted);font-size:12px;overflow-wrap:anywhere; }
+.zt-profile-stats { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:16px; }
+.zt-profile-stats a { display:grid;gap:3px;padding:12px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;color:var(--text);text-decoration:none; }
+.zt-profile-stats a:hover { border-color:var(--accent); }
+.zt-profile-stats strong { font-size:24px;color:var(--appearance-accent-text,var(--accent)); }
+.zt-profile-stats span { font-size:12px;color:var(--text-muted); }
+.zt-profile-links { display:grid;gap:8px;margin-top:14px; }
+#profileShortcut { flex:none; padding:3px; width:40px;height:40px; border-radius:50%;overflow:hidden;text-decoration:none;display:grid;place-items:center; }
+.zt-profile-avatar-small { display:grid;place-items:center;width:100%;height:100%;border-radius:50%;object-fit:cover;overflow:hidden;background:var(--accent-subtle);color:var(--appearance-accent-text,var(--accent));font-size:13px;font-weight:700; }
+@media(max-width:900px){.zt-profile-grid{grid-template-columns:1fr;}}
+@media(max-width:720px){.zt-profile{gap:14px;}.zt-profile-identity{padding-inline:14px;gap:10px;margin-top:-30px;align-items:end;flex-wrap:wrap;}.zt-profile-avatar{width:76px;height:76px;flex-basis:76px;border-width:4px;font-size:25px;}.zt-profile-local{margin-left:auto;}.zt-profile-summary{padding:12px 14px 16px;}.zt-profile-panel{padding:15px;}.zt-profile-fields{grid-template-columns:1fr;}.zt-profile-photo-actions .btn{font-size:12px;}.zt-profile-footer .btn{width:100%;}#profileShortcut{width:42px;height:42px;}}
